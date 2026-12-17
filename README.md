@@ -6,12 +6,12 @@ An SDCP patch for libfprint's `egismoc` driver on the Galaxy Book4 Pro (Egis `1c
 
 > **Status: archived, no longer maintained.**
 > I use the fingerprint reader only on Windows with the stock driver. On Ubuntu I use another quick-login method instead (biopass face recognition).
-> This repo was split out of [GB4P_ubuntu_my_preferences](https://github.com/hajunlee213/GB4P_ubuntu_my_preferences); the git history of these files is preserved there.
+> This repo was split out of [GB4P_ubuntu_my_preferences](https://github.com/hjlee213/GB4P_ubuntu_my_preferences); the git history of these files is preserved there.
 
 ## Sources
 
 - Code base: [TenSeventy7/libfprint-egismoc-sdcp](https://github.com/TenSeventy7/libfprint-egismoc-sdcp) `master` (`4d128d4`)
-- Full patched source: [hajunlee213/libfprint-egismoc-sdcp `gb4p-05a1-sdcp-v2`](https://github.com/hajunlee213/libfprint-egismoc-sdcp/tree/gb4p-05a1-sdcp-v2) (commit `b7f55ff`)
+- Full patched source: [hjlee213/libfprint-egismoc-sdcp `gb4p-05a1-sdcp-v2`](https://github.com/hjlee213/libfprint-egismoc-sdcp/tree/gb4p-05a1-sdcp-v2) (commit `7ed0ec2`)
 - Install script reference: [antoskuu/libfprint-egismoc-sdcp-fix](https://github.com/antoskuu/libfprint-egismoc-sdcp-fix)
 - My 05a1 observations, shared upstream: [TenSeventy7/libfprint-egismoc-sdcp PR #17](https://github.com/TenSeventy7/libfprint-egismoc-sdcp/pull/17#issuecomment-6913965276)
 
@@ -35,7 +35,7 @@ The idea that the 05a1 binds fingerprint templates to the host key is inferred f
 | `libfprint_egismoc_sdcp_reboot_fix.patch` / `.md` | Reboot fix patch and its write-up |
 | `libfprint_egismoc_assert_fix.patch` | `task_ssm` assert fix patch |
 | `usable_SDCP_versions_README.md` | Differences between v1 and v2 |
-| `configs/libfprint/libfprint-2.so.2.0.0` | Built v2 binary. Source: fork branch `gb4p-05a1-sdcp-v2` (`b7f55ff`) |
+| `configs/libfprint/libfprint-2.so.2.0.0` | Built v2 binary. Source: fork branch `gb4p-05a1-sdcp-v2` (`7ed0ec2`) |
 | `configs/pam/fprintd` | PAM profile (`max-tries=3 timeout=30`) |
 | `fingerprint_setup.sh` (+ `_README.md`) | Installs the patched library and PAM profile; `--restore` returns to stock |
 | `pam_fprint_tuning.sh` (+ `_README.md`) | Applies the PAM options only |
@@ -88,6 +88,6 @@ git am /path/to/gb4p-05a1-sdcp-v2.patch
 The whole repository (patches, built binary, scripts, docs) is released under the **GNU LGPL v2.1 or later** (`LGPL-2.1-or-later`). The full text is in [`COPYING`](COPYING).
 
 - The patches and `configs/libfprint/libfprint-2.so.2.0.0` are modified versions of libfprint (LGPL-2.1-or-later, copyright held by the original authors).
-- Complete source for the binary: <https://github.com/hajunlee213/libfprint-egismoc-sdcp/tree/gb4p-05a1-sdcp-v2> (`b7f55ff`, a single commit on top of upstream `4d128d4`).
+- Complete source for the binary: <https://github.com/hjlee213/libfprint-egismoc-sdcp/tree/gb4p-05a1-sdcp-v2> (`7ed0ec2`, a single commit on top of upstream `4d128d4`).
 - Changes and their dates are described in "Patch summary" above and in the git history.
 - Code from antoskuu/libfprint-egismoc-sdcp-fix is not included (link only).

@@ -6,12 +6,12 @@
 
 > **상태: 보관(archived), 유지보수 안 함.**
 > 지문인식은 Windows에서 순정 드라이버로만 쓰고, Ubuntu에서는 지문인식 대신 다른 간편 로그인(biopass 얼굴인식)을 씁니다.
-> 이 레포는 [GB4P_ubuntu_my_preferences](https://github.com/hajunlee213/GB4P_ubuntu_my_preferences)에서 분리했고, 해당 파일들의 git 기록은 그대로 남아 있습니다.
+> 이 레포는 [GB4P_ubuntu_my_preferences](https://github.com/hjlee213/GB4P_ubuntu_my_preferences)에서 분리했고, 해당 파일들의 git 기록은 그대로 남아 있습니다.
 
 ## 출처
 
 - 코드 베이스: [TenSeventy7/libfprint-egismoc-sdcp](https://github.com/TenSeventy7/libfprint-egismoc-sdcp) `master` (`4d128d4`)
-- 수정한 전체 소스: [hajunlee213/libfprint-egismoc-sdcp `gb4p-05a1-sdcp-v2`](https://github.com/hajunlee213/libfprint-egismoc-sdcp/tree/gb4p-05a1-sdcp-v2) (커밋 `b7f55ff`)
+- 수정한 전체 소스: [hjlee213/libfprint-egismoc-sdcp `gb4p-05a1-sdcp-v2`](https://github.com/hjlee213/libfprint-egismoc-sdcp/tree/gb4p-05a1-sdcp-v2) (커밋 `7ed0ec2`)
 - 설치 스크립트 참고: [antoskuu/libfprint-egismoc-sdcp-fix](https://github.com/antoskuu/libfprint-egismoc-sdcp-fix)
 - 05a1 관찰 결과를 공유한 코멘트: [TenSeventy7/libfprint-egismoc-sdcp PR #17](https://github.com/TenSeventy7/libfprint-egismoc-sdcp/pull/17#issuecomment-6913965276)
 
@@ -35,7 +35,7 @@
 | `libfprint_egismoc_sdcp_reboot_fix.patch` / `.md` | 재부팅 수정 패치와 설명 |
 | `libfprint_egismoc_assert_fix.patch` | `task_ssm` assert 수정 패치 |
 | `usable_SDCP_versions_README.md` | v1 / v2 차이 정리 |
-| `configs/libfprint/libfprint-2.so.2.0.0` | v2 빌드 바이너리. 소스: fork 브랜치 `gb4p-05a1-sdcp-v2` (`b7f55ff`) |
+| `configs/libfprint/libfprint-2.so.2.0.0` | v2 빌드 바이너리. 소스: fork 브랜치 `gb4p-05a1-sdcp-v2` (`7ed0ec2`) |
 | `configs/pam/fprintd` | PAM 프로필 (`max-tries=3 timeout=30`) |
 | `fingerprint_setup.sh` (+ `_README.md`) | 패치 라이브러리 + PAM 설치 / `--restore`로 순정 복원 |
 | `pam_fprint_tuning.sh` (+ `_README.md`) | PAM 옵션만 적용 |
@@ -88,6 +88,6 @@ git am /path/to/gb4p-05a1-sdcp-v2.patch
 이 레포 전체(패치, 빌드 바이너리, 스크립트, 문서)는 **GNU LGPL v2.1 이상**(`LGPL-2.1-or-later`)으로 배포합니다. 전문은 [`COPYING`](COPYING)에 있습니다.
 
 - 패치와 `configs/libfprint/libfprint-2.so.2.0.0`은 libfprint(LGPL-2.1-or-later, 원 저작권자들에게 저작권 있음)의 수정본입니다.
-- 바이너리에 대응하는 전체 소스: <https://github.com/hajunlee213/libfprint-egismoc-sdcp/tree/gb4p-05a1-sdcp-v2> (`b7f55ff`, upstream `4d128d4` 위의 커밋 하나).
+- 바이너리에 대응하는 전체 소스: <https://github.com/hjlee213/libfprint-egismoc-sdcp/tree/gb4p-05a1-sdcp-v2> (`7ed0ec2`, upstream `4d128d4` 위의 커밋 하나).
 - 변경 내용과 날짜는 위 "패치 요약"과 git 기록에 있습니다.
 - antoskuu/libfprint-egismoc-sdcp-fix의 코드는 포함하지 않습니다 (참고 링크만).

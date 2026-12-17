@@ -1,4 +1,4 @@
-From b7f55ff9ab1efa9924c33b27e19e56a5fc05ca57 Mon Sep 17 00:00:00 2001
+From 7ed0ec215b96c59e8c13e82575a225068724e594 Mon Sep 17 00:00:00 2001
 From: hjlee213 <220999771+hjlee213@users.noreply.github.com>
 Date: Mon, 16 Nov 2026 19:53:12 +0900
 Subject: [PATCH] egismoc: GB4P 1c7a:05a1 SDCP v2 local fix (keep host key,
